@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0B1E3F;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Fundo de vidro */
+.bg-glass {
+    background: #ffffff16;
+    backdrop-filter: blur(8px);
+}
+
+/* FORM */
+.left-box label {
+    margin-top: 15px;
+    color: #ccc;
+}
+
+.input-group {
+    position: relative;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 12px 12px 38px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.icon-input {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+/* BOTÕES */
+.btn-primary,
+.btn-google {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+}
+
+.btn-primary {
+    background: linear-gradient(to right, #0B1E3F, #0a2f6a);
+}
+
+.btn-primary:hover {
+    background: #114290;
+}
+
+.btn-google {
+    background: #fff;
+    border: 1px solid #ccc;
+}
+
+.btn-google:hover {
+    background: linear-gradient(to right, #0B1E3F, #0a2f6a);
+    color: white;
+}
+
+/* DIVISOR */
+.divider {
+    text-align: center;
+    margin-top: 15px;
+    color: #ccc;
+}
+
+/* RIGHT BOX */
+.right-box .tag {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #0B1E3F;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .container {
+        height: auto;
+        padding: 20px;
+    }
+
+    .image-card dotlottie-wc {
+        width: 250px !important;
+        height: 250px !important;
+    }
+}
+
+
+
